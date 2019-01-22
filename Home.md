@@ -1,4 +1,4 @@
-Welcome to the CSP wiki!
+Click images to view videos.
 
 Forward Environment Order: Right two goals, then left two goals
 [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/jO2Mr6A_US0/0.jpg)](http://www.youtube.com/watch?v=jO2Mr6A_US0)
