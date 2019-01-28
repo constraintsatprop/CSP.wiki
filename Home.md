@@ -1,3 +1,4 @@
+Workable demonstrations of examples in paper to appear shortly.
 Click images to view videos.
 
 Forward Environment Order: Left two goals, then right two goals
